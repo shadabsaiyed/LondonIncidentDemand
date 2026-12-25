@@ -1,0 +1,4 @@
+category,count,mean,median,std,min,max
+False Alarm,209,1008.49,993.0,105.55,778,1353
+Fire,209,335.31,312.0,107.42,185,790
+Special Service,209,664.69,635.0,163.72,384,1724

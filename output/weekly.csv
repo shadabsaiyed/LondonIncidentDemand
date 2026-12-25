@@ -1,0 +1,937 @@
+week,category,n
+2018-01-01,False Alarm,861
+2018-01-08,False Alarm,867
+2018-01-15,False Alarm,992
+2018-01-22,False Alarm,901
+2018-01-29,False Alarm,869
+2018-02-05,False Alarm,978
+2018-02-12,False Alarm,979
+2018-02-19,False Alarm,1028
+2018-02-26,False Alarm,1353
+2018-03-05,False Alarm,945
+2018-03-12,False Alarm,904
+2018-03-19,False Alarm,854
+2018-03-26,False Alarm,925
+2018-04-02,False Alarm,893
+2018-04-09,False Alarm,893
+2018-04-16,False Alarm,987
+2018-04-23,False Alarm,985
+2018-04-30,False Alarm,1042
+2018-05-07,False Alarm,993
+2018-05-14,False Alarm,959
+2018-05-21,False Alarm,1006
+2018-05-28,False Alarm,1063
+2018-06-04,False Alarm,997
+2018-06-11,False Alarm,983
+2018-06-18,False Alarm,1050
+2018-06-25,False Alarm,1044
+2018-07-02,False Alarm,1203
+2018-07-09,False Alarm,1050
+2018-07-16,False Alarm,1117
+2018-07-23,False Alarm,1158
+2018-07-30,False Alarm,1121
+2018-08-06,False Alarm,1044
+2018-08-13,False Alarm,1003
+2018-08-20,False Alarm,1058
+2018-08-27,False Alarm,1072
+2018-09-03,False Alarm,965
+2018-09-10,False Alarm,990
+2018-09-17,False Alarm,1084
+2018-09-24,False Alarm,1126
+2018-10-01,False Alarm,1074
+2018-10-08,False Alarm,1035
+2018-10-15,False Alarm,1096
+2018-10-22,False Alarm,995
+2018-10-29,False Alarm,1123
+2018-11-05,False Alarm,1126
+2018-11-12,False Alarm,974
+2018-11-19,False Alarm,1054
+2018-11-26,False Alarm,1044
+2018-12-03,False Alarm,993
+2018-12-10,False Alarm,1047
+2018-12-17,False Alarm,985
+2018-12-24,False Alarm,844
+2018-12-31,False Alarm,835
+2019-01-07,False Alarm,890
+2019-01-14,False Alarm,955
+2019-01-21,False Alarm,995
+2019-01-28,False Alarm,917
+2019-02-04,False Alarm,932
+2019-02-11,False Alarm,990
+2019-02-18,False Alarm,951
+2019-02-25,False Alarm,953
+2019-03-04,False Alarm,931
+2019-03-11,False Alarm,1003
+2019-03-18,False Alarm,928
+2019-03-25,False Alarm,1009
+2019-04-01,False Alarm,939
+2019-04-08,False Alarm,946
+2019-04-15,False Alarm,963
+2019-04-22,False Alarm,923
+2019-04-29,False Alarm,994
+2019-05-06,False Alarm,977
+2019-05-13,False Alarm,964
+2019-05-20,False Alarm,993
+2019-05-27,False Alarm,950
+2019-06-03,False Alarm,955
+2019-06-10,False Alarm,1027
+2019-06-17,False Alarm,1023
+2019-06-24,False Alarm,1186
+2019-07-01,False Alarm,1148
+2019-07-08,False Alarm,1027
+2019-07-15,False Alarm,1075
+2019-07-22,False Alarm,1202
+2019-07-29,False Alarm,1000
+2019-08-05,False Alarm,1048
+2019-08-12,False Alarm,1126
+2019-08-19,False Alarm,1151
+2019-08-26,False Alarm,1051
+2019-09-02,False Alarm,1004
+2019-09-09,False Alarm,1125
+2019-09-16,False Alarm,1115
+2019-09-23,False Alarm,1189
+2019-09-30,False Alarm,1185
+2019-10-07,False Alarm,1194
+2019-10-14,False Alarm,1098
+2019-10-21,False Alarm,1174
+2019-10-28,False Alarm,1157
+2019-11-04,False Alarm,1171
+2019-11-11,False Alarm,1155
+2019-11-18,False Alarm,1163
+2019-11-25,False Alarm,1104
+2019-12-02,False Alarm,1145
+2019-12-09,False Alarm,978
+2019-12-16,False Alarm,1032
+2019-12-23,False Alarm,900
+2019-12-30,False Alarm,898
+2020-01-06,False Alarm,941
+2020-01-13,False Alarm,1015
+2020-01-20,False Alarm,1088
+2020-01-27,False Alarm,924
+2020-02-03,False Alarm,1047
+2020-02-10,False Alarm,1050
+2020-02-17,False Alarm,934
+2020-02-24,False Alarm,969
+2020-03-02,False Alarm,1007
+2020-03-09,False Alarm,983
+2020-03-16,False Alarm,911
+2020-03-23,False Alarm,935
+2020-03-30,False Alarm,870
+2020-04-06,False Alarm,895
+2020-04-13,False Alarm,788
+2020-04-20,False Alarm,844
+2020-04-27,False Alarm,783
+2020-05-04,False Alarm,854
+2020-05-11,False Alarm,869
+2020-05-18,False Alarm,1020
+2020-05-25,False Alarm,887
+2020-06-01,False Alarm,922
+2020-06-08,False Alarm,947
+2020-06-15,False Alarm,932
+2020-06-22,False Alarm,960
+2020-06-29,False Alarm,885
+2020-07-06,False Alarm,941
+2020-07-13,False Alarm,909
+2020-07-20,False Alarm,943
+2020-07-27,False Alarm,998
+2020-08-03,False Alarm,990
+2020-08-10,False Alarm,1154
+2020-08-17,False Alarm,1007
+2020-08-24,False Alarm,983
+2020-08-31,False Alarm,985
+2020-09-07,False Alarm,994
+2020-09-14,False Alarm,1067
+2020-09-21,False Alarm,1033
+2020-09-28,False Alarm,1078
+2020-10-05,False Alarm,986
+2020-10-12,False Alarm,934
+2020-10-19,False Alarm,1057
+2020-10-26,False Alarm,963
+2020-11-02,False Alarm,1199
+2020-11-09,False Alarm,971
+2020-11-16,False Alarm,868
+2020-11-23,False Alarm,945
+2020-11-30,False Alarm,949
+2020-12-07,False Alarm,985
+2020-12-14,False Alarm,871
+2020-12-21,False Alarm,963
+2020-12-28,False Alarm,875
+2021-01-04,False Alarm,952
+2021-01-11,False Alarm,848
+2021-01-18,False Alarm,812
+2021-01-25,False Alarm,881
+2021-02-01,False Alarm,830
+2021-02-08,False Alarm,1033
+2021-02-15,False Alarm,878
+2021-02-22,False Alarm,934
+2021-03-01,False Alarm,846
+2021-03-08,False Alarm,778
+2021-03-15,False Alarm,857
+2021-03-22,False Alarm,809
+2021-03-29,False Alarm,969
+2021-04-05,False Alarm,894
+2021-04-12,False Alarm,997
+2021-04-19,False Alarm,914
+2021-04-26,False Alarm,948
+2021-05-03,False Alarm,941
+2021-05-10,False Alarm,954
+2021-05-17,False Alarm,958
+2021-05-24,False Alarm,960
+2021-05-31,False Alarm,1035
+2021-06-07,False Alarm,959
+2021-06-14,False Alarm,1091
+2021-06-21,False Alarm,1089
+2021-06-28,False Alarm,1038
+2021-07-05,False Alarm,987
+2021-07-12,False Alarm,1179
+2021-07-19,False Alarm,1216
+2021-07-26,False Alarm,1069
+2021-08-02,False Alarm,1086
+2021-08-09,False Alarm,1041
+2021-08-16,False Alarm,1100
+2021-08-23,False Alarm,979
+2021-08-30,False Alarm,1006
+2021-09-06,False Alarm,1153
+2021-09-13,False Alarm,1145
+2021-09-20,False Alarm,1142
+2021-09-27,False Alarm,1243
+2021-10-04,False Alarm,1290
+2021-10-11,False Alarm,1174
+2021-10-18,False Alarm,1217
+2021-10-25,False Alarm,1145
+2021-11-01,False Alarm,1219
+2021-11-08,False Alarm,1111
+2021-11-15,False Alarm,1130
+2021-11-22,False Alarm,1130
+2021-11-29,False Alarm,1180
+2021-12-06,False Alarm,1129
+2021-12-13,False Alarm,1039
+2021-12-20,False Alarm,1059
+2021-12-27,False Alarm,1016
+2022-01-03,False Alarm,953
+2022-01-10,False Alarm,1108
+2022-01-17,False Alarm,1132
+2022-01-24,False Alarm,1076
+2022-01-31,False Alarm,987
+2022-02-07,False Alarm,1045
+2022-02-14,False Alarm,1029
+2022-02-21,False Alarm,1044
+2022-02-28,False Alarm,1075
+2022-03-07,False Alarm,1006
+2022-03-14,False Alarm,1036
+2022-03-21,False Alarm,1047
+2022-03-28,False Alarm,1081
+2022-04-04,False Alarm,1069
+2022-04-11,False Alarm,1050
+2022-04-18,False Alarm,1029
+2022-04-25,False Alarm,1084
+2022-05-02,False Alarm,1013
+2022-05-09,False Alarm,1079
+2022-05-16,False Alarm,1174
+2022-05-23,False Alarm,1078
+2022-05-30,False Alarm,1072
+2022-06-06,False Alarm,1048
+2022-06-13,False Alarm,1136
+2022-06-20,False Alarm,1043
+2022-06-27,False Alarm,1098
+2022-07-04,False Alarm,1112
+2022-07-11,False Alarm,1165
+2022-07-18,False Alarm,1239
+2022-07-25,False Alarm,1137
+2022-08-01,False Alarm,1104
+2022-08-08,False Alarm,1299
+2022-08-15,False Alarm,1147
+2022-08-22,False Alarm,1130
+2022-08-29,False Alarm,1093
+2022-09-05,False Alarm,1220
+2022-09-12,False Alarm,1179
+2022-09-19,False Alarm,1206
+2022-09-26,False Alarm,1200
+2022-10-03,False Alarm,1242
+2022-10-10,False Alarm,1178
+2022-10-17,False Alarm,1281
+2022-10-24,False Alarm,1268
+2022-10-31,False Alarm,1308
+2022-11-07,False Alarm,1215
+2022-11-14,False Alarm,1193
+2022-11-21,False Alarm,1155
+2022-11-28,False Alarm,1133
+2022-12-05,False Alarm,1398
+2022-12-12,False Alarm,1463
+2022-12-19,False Alarm,1595
+2022-12-26,False Alarm,1027
+2023-01-02,False Alarm,986
+2023-01-09,False Alarm,1054
+2023-01-16,False Alarm,1302
+2023-01-23,False Alarm,1162
+2023-01-30,False Alarm,1160
+2023-02-06,False Alarm,1157
+2023-02-13,False Alarm,1069
+2023-02-20,False Alarm,1057
+2023-02-27,False Alarm,1095
+2023-03-06,False Alarm,1175
+2023-03-13,False Alarm,1129
+2023-03-20,False Alarm,1054
+2023-03-27,False Alarm,1089
+2023-04-03,False Alarm,1110
+2023-04-10,False Alarm,999
+2023-04-17,False Alarm,1039
+2023-04-24,False Alarm,1115
+2023-05-01,False Alarm,1050
+2023-05-08,False Alarm,1173
+2023-05-15,False Alarm,1164
+2023-05-22,False Alarm,1136
+2023-05-29,False Alarm,1066
+2023-06-05,False Alarm,1267
+2023-06-12,False Alarm,1216
+2023-06-19,False Alarm,1229
+2023-06-26,False Alarm,1157
+2023-07-03,False Alarm,1218
+2023-07-10,False Alarm,1221
+2023-07-17,False Alarm,1229
+2023-07-24,False Alarm,1271
+2023-07-31,False Alarm,1231
+2023-08-07,False Alarm,1123
+2023-08-14,False Alarm,1232
+2023-08-21,False Alarm,1196
+2023-08-28,False Alarm,1274
+2023-09-04,False Alarm,1433
+2023-09-11,False Alarm,1216
+2023-09-18,False Alarm,1360
+2023-09-25,False Alarm,1273
+2023-10-02,False Alarm,1316
+2023-10-09,False Alarm,1405
+2023-10-16,False Alarm,1516
+2023-10-23,False Alarm,1354
+2023-10-30,False Alarm,1394
+2023-11-06,False Alarm,1387
+2023-11-13,False Alarm,1338
+2023-11-20,False Alarm,1301
+2023-11-27,False Alarm,1419
+2023-12-04,False Alarm,1297
+2023-12-11,False Alarm,1287
+2023-12-18,False Alarm,1233
+2018-01-01,Fire,292
+2018-01-08,Fire,288
+2018-01-15,Fire,305
+2018-01-22,Fire,258
+2018-01-29,Fire,313
+2018-02-05,Fire,315
+2018-02-12,Fire,269
+2018-02-19,Fire,321
+2018-02-26,Fire,271
+2018-03-05,Fire,277
+2018-03-12,Fire,270
+2018-03-19,Fire,355
+2018-03-26,Fire,267
+2018-04-02,Fire,270
+2018-04-09,Fire,256
+2018-04-16,Fire,444
+2018-04-23,Fire,350
+2018-04-30,Fire,330
+2018-05-07,Fire,433
+2018-05-14,Fire,472
+2018-05-21,Fire,362
+2018-05-28,Fire,322
+2018-06-04,Fire,390
+2018-06-11,Fire,445
+2018-06-18,Fire,557
+2018-06-25,Fire,689
+2018-07-02,Fire,790
+2018-07-09,Fire,717
+2018-07-16,Fire,761
+2018-07-23,Fire,715
+2018-07-30,Fire,538
+2018-08-06,Fire,416
+2018-08-13,Fire,360
+2018-08-20,Fire,322
+2018-08-27,Fire,326
+2018-09-03,Fire,406
+2018-09-10,Fire,342
+2018-09-17,Fire,347
+2018-09-24,Fire,403
+2018-10-01,Fire,353
+2018-10-08,Fire,359
+2018-10-15,Fire,322
+2018-10-22,Fire,361
+2018-10-29,Fire,426
+2018-11-05,Fire,378
+2018-11-12,Fire,273
+2018-11-19,Fire,328
+2018-11-26,Fire,263
+2018-12-03,Fire,250
+2018-12-10,Fire,264
+2018-12-17,Fire,240
+2018-12-24,Fire,241
+2018-12-31,Fire,358
+2019-01-07,Fire,289
+2019-01-14,Fire,309
+2019-01-21,Fire,272
+2019-01-28,Fire,262
+2019-02-04,Fire,243
+2019-02-11,Fire,295
+2019-02-18,Fire,314
+2019-02-25,Fire,301
+2019-03-04,Fire,300
+2019-03-11,Fire,263
+2019-03-18,Fire,312
+2019-03-25,Fire,430
+2019-04-01,Fire,288
+2019-04-08,Fire,347
+2019-04-15,Fire,473
+2019-04-22,Fire,453
+2019-04-29,Fire,401
+2019-05-06,Fire,315
+2019-05-13,Fire,427
+2019-05-20,Fire,542
+2019-05-27,Fire,454
+2019-06-03,Fire,410
+2019-06-10,Fire,300
+2019-06-17,Fire,375
+2019-06-24,Fire,370
+2019-07-01,Fire,498
+2019-07-08,Fire,476
+2019-07-15,Fire,365
+2019-07-22,Fire,437
+2019-07-29,Fire,347
+2019-08-05,Fire,342
+2019-08-12,Fire,286
+2019-08-19,Fire,420
+2019-08-26,Fire,509
+2019-09-02,Fire,418
+2019-09-09,Fire,451
+2019-09-16,Fire,496
+2019-09-23,Fire,251
+2019-09-30,Fire,268
+2019-10-07,Fire,269
+2019-10-14,Fire,262
+2019-10-21,Fire,287
+2019-10-28,Fire,303
+2019-11-04,Fire,300
+2019-11-11,Fire,269
+2019-11-18,Fire,290
+2019-11-25,Fire,272
+2019-12-02,Fire,287
+2019-12-09,Fire,263
+2019-12-16,Fire,239
+2019-12-23,Fire,262
+2019-12-30,Fire,293
+2020-01-06,Fire,268
+2020-01-13,Fire,254
+2020-01-20,Fire,258
+2020-01-27,Fire,267
+2020-02-03,Fire,316
+2020-02-10,Fire,261
+2020-02-17,Fire,257
+2020-02-24,Fire,234
+2020-03-02,Fire,279
+2020-03-09,Fire,252
+2020-03-16,Fire,325
+2020-03-23,Fire,372
+2020-03-30,Fire,370
+2020-04-06,Fire,415
+2020-04-13,Fire,352
+2020-04-20,Fire,454
+2020-04-27,Fire,226
+2020-05-04,Fire,332
+2020-05-11,Fire,437
+2020-05-18,Fire,564
+2020-05-25,Fire,707
+2020-06-01,Fire,487
+2020-06-08,Fire,327
+2020-06-15,Fire,324
+2020-06-22,Fire,485
+2020-06-29,Fire,339
+2020-07-06,Fire,328
+2020-07-13,Fire,403
+2020-07-20,Fire,449
+2020-07-27,Fire,489
+2020-08-03,Fire,586
+2020-08-10,Fire,435
+2020-08-17,Fire,275
+2020-08-24,Fire,254
+2020-08-31,Fire,334
+2020-09-07,Fire,382
+2020-09-14,Fire,461
+2020-09-21,Fire,342
+2020-09-28,Fire,232
+2020-10-05,Fire,222
+2020-10-12,Fire,226
+2020-10-19,Fire,229
+2020-10-26,Fire,244
+2020-11-02,Fire,390
+2020-11-09,Fire,236
+2020-11-16,Fire,238
+2020-11-23,Fire,230
+2020-11-30,Fire,240
+2020-12-07,Fire,226
+2020-12-14,Fire,185
+2020-12-21,Fire,198
+2020-12-28,Fire,302
+2021-01-04,Fire,233
+2021-01-11,Fire,196
+2021-01-18,Fire,187
+2021-01-25,Fire,190
+2021-02-01,Fire,196
+2021-02-08,Fire,250
+2021-02-15,Fire,213
+2021-02-22,Fire,333
+2021-03-01,Fire,284
+2021-03-08,Fire,265
+2021-03-15,Fire,260
+2021-03-22,Fire,321
+2021-03-29,Fire,404
+2021-04-05,Fire,426
+2021-04-12,Fire,378
+2021-04-19,Fire,457
+2021-04-26,Fire,384
+2021-05-03,Fire,291
+2021-05-10,Fire,234
+2021-05-17,Fire,244
+2021-05-24,Fire,260
+2021-05-31,Fire,361
+2021-06-07,Fire,415
+2021-06-14,Fire,346
+2021-06-21,Fire,257
+2021-06-28,Fire,236
+2021-07-05,Fire,236
+2021-07-12,Fire,335
+2021-07-19,Fire,349
+2021-07-26,Fire,243
+2021-08-02,Fire,238
+2021-08-09,Fire,231
+2021-08-16,Fire,266
+2021-08-23,Fire,321
+2021-08-30,Fire,314
+2021-09-06,Fire,334
+2021-09-13,Fire,249
+2021-09-20,Fire,277
+2021-09-27,Fire,246
+2021-10-04,Fire,231
+2021-10-11,Fire,272
+2021-10-18,Fire,263
+2021-10-25,Fire,301
+2021-11-01,Fire,440
+2021-11-08,Fire,288
+2021-11-15,Fire,324
+2021-11-22,Fire,266
+2021-11-29,Fire,263
+2021-12-06,Fire,238
+2021-12-13,Fire,255
+2021-12-20,Fire,230
+2021-12-27,Fire,266
+2022-01-03,Fire,218
+2022-01-10,Fire,244
+2022-01-17,Fire,241
+2022-01-24,Fire,295
+2022-01-31,Fire,305
+2022-02-07,Fire,274
+2022-02-14,Fire,240
+2022-02-21,Fire,271
+2022-02-28,Fire,237
+2022-03-07,Fire,306
+2022-03-14,Fire,298
+2022-03-21,Fire,395
+2022-03-28,Fire,358
+2022-04-04,Fire,274
+2022-04-11,Fire,424
+2022-04-18,Fire,467
+2022-04-25,Fire,459
+2022-05-02,Fire,377
+2022-05-09,Fire,372
+2022-05-16,Fire,355
+2022-05-23,Fire,339
+2022-05-30,Fire,346
+2022-06-06,Fire,342
+2022-06-13,Fire,535
+2022-06-20,Fire,488
+2022-06-27,Fire,454
+2022-07-04,Fire,553
+2022-07-11,Fire,812
+2022-07-18,Fire,863
+2022-07-25,Fire,680
+2022-08-01,Fire,777
+2022-08-08,Fire,921
+2022-08-15,Fire,470
+2022-08-22,Fire,331
+2022-08-29,Fire,373
+2022-09-05,Fire,234
+2022-09-12,Fire,281
+2022-09-19,Fire,320
+2022-09-26,Fire,280
+2022-10-03,Fire,300
+2022-10-10,Fire,310
+2022-10-17,Fire,260
+2022-10-24,Fire,303
+2022-10-31,Fire,303
+2022-11-07,Fire,256
+2022-11-14,Fire,234
+2022-11-21,Fire,219
+2022-11-28,Fire,241
+2022-12-05,Fire,304
+2022-12-12,Fire,240
+2022-12-19,Fire,221
+2022-12-26,Fire,278
+2023-01-02,Fire,217
+2023-01-09,Fire,195
+2023-01-16,Fire,241
+2023-01-23,Fire,269
+2023-01-30,Fire,313
+2023-02-06,Fire,310
+2023-02-13,Fire,326
+2023-02-20,Fire,272
+2023-02-27,Fire,313
+2023-03-06,Fire,231
+2023-03-13,Fire,215
+2023-03-20,Fire,246
+2023-03-27,Fire,227
+2023-04-03,Fire,355
+2023-04-10,Fire,227
+2023-04-17,Fire,299
+2023-04-24,Fire,275
+2023-05-01,Fire,324
+2023-05-08,Fire,230
+2023-05-15,Fire,325
+2023-05-22,Fire,378
+2023-05-29,Fire,482
+2023-06-05,Fire,493
+2023-06-12,Fire,458
+2023-06-19,Fire,442
+2023-06-26,Fire,395
+2023-07-03,Fire,381
+2023-07-10,Fire,358
+2023-07-17,Fire,410
+2023-07-24,Fire,295
+2023-07-31,Fire,276
+2023-08-07,Fire,304
+2023-08-14,Fire,356
+2023-08-21,Fire,334
+2023-08-28,Fire,356
+2023-09-04,Fire,416
+2023-09-11,Fire,357
+2023-09-18,Fire,268
+2023-09-25,Fire,331
+2023-10-02,Fire,371
+2023-10-09,Fire,327
+2023-10-16,Fire,251
+2023-10-23,Fire,211
+2023-10-30,Fire,281
+2023-11-06,Fire,267
+2023-11-13,Fire,257
+2023-11-20,Fire,298
+2023-11-27,Fire,240
+2023-12-04,Fire,226
+2023-12-11,Fire,251
+2023-12-18,Fire,281
+2018-01-01,Special Service,615
+2018-01-08,Special Service,503
+2018-01-15,Special Service,574
+2018-01-22,Special Service,578
+2018-01-29,Special Service,552
+2018-02-05,Special Service,542
+2018-02-12,Special Service,536
+2018-02-19,Special Service,579
+2018-02-26,Special Service,1652
+2018-03-05,Special Service,749
+2018-03-12,Special Service,556
+2018-03-19,Special Service,555
+2018-03-26,Special Service,530
+2018-04-02,Special Service,544
+2018-04-09,Special Service,525
+2018-04-16,Special Service,660
+2018-04-23,Special Service,523
+2018-04-30,Special Service,579
+2018-05-07,Special Service,671
+2018-05-14,Special Service,567
+2018-05-21,Special Service,777
+2018-05-28,Special Service,783
+2018-06-04,Special Service,588
+2018-06-11,Special Service,636
+2018-06-18,Special Service,653
+2018-06-25,Special Service,725
+2018-07-02,Special Service,771
+2018-07-09,Special Service,790
+2018-07-16,Special Service,674
+2018-07-23,Special Service,757
+2018-07-30,Special Service,632
+2018-08-06,Special Service,645
+2018-08-13,Special Service,549
+2018-08-20,Special Service,635
+2018-08-27,Special Service,599
+2018-09-03,Special Service,591
+2018-09-10,Special Service,600
+2018-09-17,Special Service,660
+2018-09-24,Special Service,650
+2018-10-01,Special Service,570
+2018-10-08,Special Service,602
+2018-10-15,Special Service,667
+2018-10-22,Special Service,598
+2018-10-29,Special Service,628
+2018-11-05,Special Service,639
+2018-11-12,Special Service,620
+2018-11-19,Special Service,616
+2018-11-26,Special Service,634
+2018-12-03,Special Service,648
+2018-12-10,Special Service,651
+2018-12-17,Special Service,632
+2018-12-24,Special Service,566
+2018-12-31,Special Service,537
+2019-01-07,Special Service,501
+2019-01-14,Special Service,525
+2019-01-21,Special Service,600
+2019-01-28,Special Service,603
+2019-02-04,Special Service,604
+2019-02-11,Special Service,538
+2019-02-18,Special Service,596
+2019-02-25,Special Service,542
+2019-03-04,Special Service,685
+2019-03-11,Special Service,585
+2019-03-18,Special Service,533
+2019-03-25,Special Service,560
+2019-04-01,Special Service,534
+2019-04-08,Special Service,573
+2019-04-15,Special Service,607
+2019-04-22,Special Service,620
+2019-04-29,Special Service,627
+2019-05-06,Special Service,585
+2019-05-13,Special Service,620
+2019-05-20,Special Service,605
+2019-05-27,Special Service,692
+2019-06-03,Special Service,639
+2019-06-10,Special Service,735
+2019-06-17,Special Service,597
+2019-06-24,Special Service,697
+2019-07-01,Special Service,710
+2019-07-08,Special Service,712
+2019-07-15,Special Service,666
+2019-07-22,Special Service,778
+2019-07-29,Special Service,629
+2019-08-05,Special Service,718
+2019-08-12,Special Service,645
+2019-08-19,Special Service,661
+2019-08-26,Special Service,669
+2019-09-02,Special Service,636
+2019-09-09,Special Service,640
+2019-09-16,Special Service,659
+2019-09-23,Special Service,742
+2019-09-30,Special Service,764
+2019-10-07,Special Service,630
+2019-10-14,Special Service,633
+2019-10-21,Special Service,596
+2019-10-28,Special Service,664
+2019-11-04,Special Service,692
+2019-11-11,Special Service,643
+2019-11-18,Special Service,600
+2019-11-25,Special Service,636
+2019-12-02,Special Service,654
+2019-12-09,Special Service,675
+2019-12-16,Special Service,724
+2019-12-23,Special Service,632
+2019-12-30,Special Service,580
+2020-01-06,Special Service,559
+2020-01-13,Special Service,571
+2020-01-20,Special Service,565
+2020-01-27,Special Service,579
+2020-02-03,Special Service,796
+2020-02-10,Special Service,709
+2020-02-17,Special Service,619
+2020-02-24,Special Service,595
+2020-03-02,Special Service,569
+2020-03-09,Special Service,589
+2020-03-16,Special Service,505
+2020-03-23,Special Service,500
+2020-03-30,Special Service,384
+2020-04-06,Special Service,442
+2020-04-13,Special Service,402
+2020-04-20,Special Service,410
+2020-04-27,Special Service,433
+2020-05-04,Special Service,459
+2020-05-11,Special Service,462
+2020-05-18,Special Service,557
+2020-05-25,Special Service,536
+2020-06-01,Special Service,550
+2020-06-08,Special Service,505
+2020-06-15,Special Service,615
+2020-06-22,Special Service,675
+2020-06-29,Special Service,510
+2020-07-06,Special Service,593
+2020-07-13,Special Service,611
+2020-07-20,Special Service,620
+2020-07-27,Special Service,628
+2020-08-03,Special Service,683
+2020-08-10,Special Service,1065
+2020-08-17,Special Service,697
+2020-08-24,Special Service,695
+2020-08-31,Special Service,637
+2020-09-07,Special Service,585
+2020-09-14,Special Service,639
+2020-09-21,Special Service,641
+2020-09-28,Special Service,810
+2020-10-05,Special Service,652
+2020-10-12,Special Service,598
+2020-10-19,Special Service,611
+2020-10-26,Special Service,615
+2020-11-02,Special Service,616
+2020-11-09,Special Service,521
+2020-11-16,Special Service,515
+2020-11-23,Special Service,581
+2020-11-30,Special Service,609
+2020-12-07,Special Service,633
+2020-12-14,Special Service,610
+2020-12-21,Special Service,648
+2020-12-28,Special Service,656
+2021-01-04,Special Service,528
+2021-01-11,Special Service,504
+2021-01-18,Special Service,543
+2021-01-25,Special Service,554
+2021-02-01,Special Service,574
+2021-02-08,Special Service,773
+2021-02-15,Special Service,664
+2021-02-22,Special Service,607
+2021-03-01,Special Service,566
+2021-03-08,Special Service,661
+2021-03-15,Special Service,637
+2021-03-22,Special Service,644
+2021-03-29,Special Service,680
+2021-04-05,Special Service,664
+2021-04-12,Special Service,662
+2021-04-19,Special Service,679
+2021-04-26,Special Service,698
+2021-05-03,Special Service,773
+2021-05-10,Special Service,723
+2021-05-17,Special Service,755
+2021-05-24,Special Service,792
+2021-05-31,Special Service,824
+2021-06-07,Special Service,913
+2021-06-14,Special Service,906
+2021-06-21,Special Service,1031
+2021-06-28,Special Service,804
+2021-07-05,Special Service,773
+2021-07-12,Special Service,1724
+2021-07-19,Special Service,1592
+2021-07-26,Special Service,845
+2021-08-02,Special Service,851
+2021-08-09,Special Service,852
+2021-08-16,Special Service,798
+2021-08-23,Special Service,772
+2021-08-30,Special Service,778
+2021-09-06,Special Service,901
+2021-09-13,Special Service,773
+2021-09-20,Special Service,785
+2021-09-27,Special Service,869
+2021-10-04,Special Service,938
+2021-10-11,Special Service,748
+2021-10-18,Special Service,928
+2021-10-25,Special Service,821
+2021-11-01,Special Service,847
+2021-11-08,Special Service,733
+2021-11-15,Special Service,737
+2021-11-22,Special Service,867
+2021-11-29,Special Service,859
+2021-12-06,Special Service,818
+2021-12-13,Special Service,751
+2021-12-20,Special Service,787
+2021-12-27,Special Service,846
+2022-01-03,Special Service,719
+2022-01-10,Special Service,749
+2022-01-17,Special Service,794
+2022-01-24,Special Service,793
+2022-01-31,Special Service,826
+2022-02-07,Special Service,782
+2022-02-14,Special Service,1532
+2022-02-21,Special Service,866
+2022-02-28,Special Service,749
+2022-03-07,Special Service,781
+2022-03-14,Special Service,744
+2022-03-21,Special Service,765
+2022-03-28,Special Service,803
+2022-04-04,Special Service,768
+2022-04-11,Special Service,807
+2022-04-18,Special Service,770
+2022-04-25,Special Service,730
+2022-05-02,Special Service,815
+2022-05-09,Special Service,841
+2022-05-16,Special Service,884
+2022-05-23,Special Service,799
+2022-05-30,Special Service,783
+2022-06-06,Special Service,860
+2022-06-13,Special Service,990
+2022-06-20,Special Service,925
+2022-06-27,Special Service,789
+2022-07-04,Special Service,866
+2022-07-11,Special Service,1044
+2022-07-18,Special Service,1028
+2022-07-25,Special Service,883
+2022-08-01,Special Service,817
+2022-08-08,Special Service,988
+2022-08-15,Special Service,1138
+2022-08-22,Special Service,952
+2022-08-29,Special Service,875
+2022-09-05,Special Service,923
+2022-09-12,Special Service,790
+2022-09-19,Special Service,836
+2022-09-26,Special Service,936
+2022-10-03,Special Service,913
+2022-10-10,Special Service,846
+2022-10-17,Special Service,974
+2022-10-24,Special Service,873
+2022-10-31,Special Service,1090
+2022-11-07,Special Service,925
+2022-11-14,Special Service,902
+2022-11-21,Special Service,892
+2022-11-28,Special Service,913
+2022-12-05,Special Service,1040
+2022-12-12,Special Service,1415
+2022-12-19,Special Service,1153
+2022-12-26,Special Service,915
+2023-01-02,Special Service,845
+2023-01-09,Special Service,789
+2023-01-16,Special Service,930
+2023-01-23,Special Service,895
+2023-01-30,Special Service,857
+2023-02-06,Special Service,795
+2023-02-13,Special Service,828
+2023-02-20,Special Service,772
+2023-02-27,Special Service,806
+2023-03-06,Special Service,821
+2023-03-13,Special Service,833
+2023-03-20,Special Service,771
+2023-03-27,Special Service,822
+2023-04-03,Special Service,824
+2023-04-10,Special Service,782
+2023-04-17,Special Service,749
+2023-04-24,Special Service,912
+2023-05-01,Special Service,843
+2023-05-08,Special Service,868
+2023-05-15,Special Service,826
+2023-05-22,Special Service,854
+2023-05-29,Special Service,906
+2023-06-05,Special Service,908
+2023-06-12,Special Service,1124
+2023-06-19,Special Service,1005
+2023-06-26,Special Service,935
+2023-07-03,Special Service,926
+2023-07-10,Special Service,877
+2023-07-17,Special Service,868
+2023-07-24,Special Service,844
+2023-07-31,Special Service,906
+2023-08-07,Special Service,902
+2023-08-14,Special Service,894
+2023-08-21,Special Service,865
+2023-08-28,Special Service,865
+2023-09-04,Special Service,1075
+2023-09-11,Special Service,946
+2023-09-18,Special Service,1040
+2023-09-25,Special Service,882
+2023-10-02,Special Service,840
+2023-10-09,Special Service,992
+2023-10-16,Special Service,990
+2023-10-23,Special Service,891
+2023-10-30,Special Service,1048
+2023-11-06,Special Service,1014
+2023-11-13,Special Service,1030
+2023-11-20,Special Service,987
+2023-11-27,Special Service,1107
+2023-12-04,Special Service,1085
+2023-12-11,Special Service,1029
+2023-12-18,Special Service,1059
