@@ -362,6 +362,22 @@ The project demonstrates a reproducible forecasting workflow using historical da
 | openpyxl | Excel workbook processing |
 | joblib | Model persistence |
 
+
+## Dashboard Screenshots
+
+### Incident Trends
+![Incident Trends](screenshots/incident-trends.png)
+
+### Model Performance
+![Model Performance](screenshots/model-performance.png)
+
+### Error Diagnostics
+![Error Diagnostics](screenshots/error-diagnostics.png)
+
+### Historical Forecast
+![Historical Forecast](screenshots/historical-forecast.png)
+
+
 ## Data Source and Licence
 
 Data published by the London Fire Brigade through the London Datastore.
